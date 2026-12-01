@@ -1,0 +1,101 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CareerPilot | Career Studio</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body>
+
+<div id="landing" class="landing">
+  <header class="landing-nav">
+    <a class="logo" href="#" aria-label="CareerPilot home">✦ careerpilot</a>
+    <nav class="landing-links">
+      <a href="#features">Features</a><a href="#how">How it works</a>
+    </nav>
+    <div class="landing-actions">
+      <button class="nav-login" data-auth="login">Login</button>
+      <button class="primary nav-register" data-auth="register">Register →</button>
+    </div>
+  </header>
+  <main>
+    <section class="landing-hero">
+      <div class="landing-copy">
+        <span class="eyebrow">✦ YOUR PERSONAL CAREER COMPANION</span>
+        <h1>Your future starts<br>with <em>one smart step.</em></h1>
+        <p>Build a professional resume, discover career opportunities and create a learning roadmap — all in one place.</p>
+        <div class="landing-cta">
+          <button class="primary" data-auth="register">Get started free ↗</button>
+          <button class="outline" data-auth="login">I already have an account</button>
+        </div>
+        <div class="landing-proof"><span>✓ Resume builder</span><span>✓ Career guidance</span><span>✓ Learning roadmap</span></div>
+      </div>
+      <div class="landing-visual">
+        <div class="visual-glow"></div>
+        <div class="mock-window">
+          <div class="mock-top"><span>✦ careerpilot</span><span>•••</span></div>
+          <div class="mock-greeting"><small>YOUR CAREER DASHBOARD</small><h2>Make your next move.</h2><p>Your growth journey, all in one view.</p></div>
+          <div class="mock-stats"><div><small>PROFILE</small><b>80%</b><i><span></span></i></div><div><small>CAREER MATCH</small><b>92%</b><i><span></span></i></div></div>
+          <div class="mock-feature"><span class="mock-icon">▤</span><div><b>Resume builder</b><small>Create your professional story</small></div><strong>↗</strong></div>
+          <div class="mock-feature"><span class="mock-icon mint-icon">✳</span><div><b>Career guidance</b><small>Explore paths that fit your skills</small></div><strong>↗</strong></div>
+          <div class="mock-feature"><span class="mock-icon lilac-icon">⌁</span><div><b>Learning roadmap</b><small>Turn goals into small steps</small></div><strong>↗</strong></div>
+        </div>
+        <div class="float-note">✦ Your next chapter starts here</div>
+      </div>
+    </section>
+    <section class="landing-features" id="features">
+      <div class="landing-section-heading"><span class="eyebrow">YOUR CAREER TOOLKIT</span><h2>Everything you need to move forward.</h2><p>Simple tools to help you prepare, improve and grow with confidence.</p></div>
+      <div class="landing-feature-grid">
+        <article><span>▤</span><h3>Resume Builder</h3><p>Create a clean, professional resume and save it as a PDF.</p></article>
+        <article><span>◉</span><h3>Resume Analyzer</h3><p>Review your resume and identify areas you can improve.</p></article>
+        <article><span>✳</span><h3>Career Guidance</h3><p>Explore career options based on your skills and interests.</p></article>
+        <article><span>⌁</span><h3>Learning Roadmap</h3><p>Follow a step-by-step path to build job-ready skills.</p></article>
+      </div>
+    </section>
+    <section class="landing-how" id="how"><span class="eyebrow">GET STARTED IN THREE STEPS</span><h2>Your journey, made simple.</h2><div class="how-grid"><div><b>01</b><h3>Create your account</h3><p>Register or log in to access your personal workspace.</p></div><div><b>02</b><h3>Build your profile</h3><p>Add your education, skills, projects and career interests.</p></div><div><b>03</b><h3>Plan your next move</h3><p>Use your dashboard to build, review and grow your career.</p></div></div><button class="primary" data-auth="register">Start your journey →</button></section>
+  </main>
+  <footer class="landing-footer">✦ CAREERPILOT <span>Build with purpose. Grow with confidence.</span></footer>
+</div>
+
+<div id="auth" hidden class="auth">
+  <div class="art">
+    <div class="logo">✦ careerpilot</div>
+    <div class="art-content">
+      <span class="auth-kicker">YOUR NEXT CHAPTER STARTS HERE</span>
+      <h1>Make your<br><i>next move</i><br>your best move.</h1>
+      <p>Build a standout resume, understand your strengths and find a career path that feels right.</p>
+      <div class="auth-pills"><span class="pill">✦ Resume studio</span><span class="pill">↗ Career match</span><span class="pill">◎ Skill roadmap</span></div>
+      <div class="art-mini-card"><span class="mini-spark">✦</span><div><b>Your career, in motion.</b><small>One smart step at a time.</small></div><strong>↗</strong></div>
+    </div>
+    <small class="art-foot">A little clarity can change everything.</small>
+  </div>
+  <div class="authform">
+    <div class="auth-form-inner">
+      <div class="logo mobilelogo">✦ careerpilot</div>
+      <div class="form-mark">✦ <span>CAREERPILOT ACCOUNT</span></div>
+      <small class="form-eyebrow">YOUR CAREER JOURNEY</small>
+      <h2 id="authTitle">Your future looks good.</h2>
+      <p class="muted" id="authSub">Sign in to pick up where your journey begins.</p>
+      <form id="authForm">
+        <div id="nameWrap" class="field" hidden><label>Full name</label><input id="name" placeholder="Your name" autocomplete="name"></div>
+        <div class="field"><label>Email address</label><input id="email" type="email" required placeholder="you@example.com" autocomplete="email"></div>
+        <div class="field"><label>Password</label><input id="password" type="password" required minlength="6" placeholder="At least 6 characters" autocomplete="current-password"></div>
+        <button class="primary wide" id="authSubmit">Sign in →</button>
+      </form>
+      <p class="switch" id="switchText">New to CareerPilot? <button id="switchAuth" type="button">Create an account</button></p>
+      <div class="form-note"><span>●</span> Demo mode: saved only in this browser.</div>
+    </div>
+  </div>
+</div>
+<div id="successPage" hidden class="success-page">
+  <div class="success-card">
+    <div class="success-check">✓</div>
+    <small class="eyebrow">CAREERPILOT ACCOUNT</small>
+    <h1 id="successTitle">You're all set!</h1>
+    <p id="successMessage">Your account is ready. Continue to your personal dashboard.</p>
+    <div class="success-user"><span>ACCOUNT</span><b id="successName">User</b><small id="successEmail">user@example.com</small></div>
+    <button class="primary wide" id="continueDashboard">Access my dashboard →</button>
+    <button class="success-home" id="backHome">Back to home</button>
+  </div>
+</div>
+<div id="app" hidden><aside class="sidebar" id="sidebar"><div class="logo">✦ careerpilot</div><small class="navlabel">WORKSPACE</small><nav><button class="nav active" data-page="dashboard">▦　Overview</button><button class="nav" data-page="builder">▤　Resume builder</button><button class="nav" data-page="analyzer">◉　Resume analyzer</button><button class="nav" data-page="career">✳　Career guidance</button><button class="nav" data-page="roadmap">⌁　Learning roadmap</button><button class="nav" data-page="profile">👤　My Profile</button></nav><div class="sidebottom"><div class="help"><b>Small steps, big future.</b><p>Keep building. Your next opportunity is closer than you think.</p></div><button class="nav" id="logout">↪　Sign out</button></div></aside><main><header><button id="menu" class="menubtn">☰</button><span>Workspace　/　<b id="crumb">Overview</b></span><span id="date"></span></header><div class="wrap">
+<section class="page active" id="dashboard"><div class="welcome"><div><small>YOUR CAREER, IN MOTION</small><h1>Good things ahead, <span id="welcome">there</span><em>.</em></h1><p class="muted">A little progress today can open a big door tomorrow.</p></div><button class="dark" data-go="builder">Build my resume ↗</button></div><div class="hero"><small>✦ YOUR PERSONAL CAREER STUDIO</small><h2>Turn your potential<br>into your next opportunity.</h2><p>Everything you need to present your best self and plan what comes next.</p><button class="light" data-go="career">Explore my career path →</button><div class="hero-sticker">✦<b>Ready for<br>what's next?</b></div></div><div class="sectiontitle"><div><small>YOUR TOOLKIT</small><h2>Choose your next step</h2></div><span class="muted">Four ways to move forward</span></div><div class="cards"><article class="tile peach"><small>01 / CREATE</small><h3>Resume builder</h3><p>Bring your education, skills and projects together in a polished resume.</p><button data-go="builder">Create resume →</button></article><article class="tile lilac"><small>02 / IMPROVE</small><h3>Resume analyzer</h3><p>Get a quick review with practical ideas to strengthen your profile.</p><button data-go="analyzer">Review resume →</button></article><article class="tile mint"><small>03 / DISCOVER</small><h3>Career guidance</h3><p>Explore roles that connect with your interests and current skills.</p><button data-go="career">Find my direction →</button></article><article class="tile yellow"><small>04 / GROW</small><h3>Learning roadmap</h3><p>Turn a career goal into manageable learning steps and projects.</p><button data-go="roadmap">View roadmap →</button></article></div><div class="lower"><div class="panel"><small>YOUR STARTING POINT</small><h3>Profile checklist <b id="count">0/4</b></h3><div class="bar"><i id="bar"></i></div><div id="checklist" class="checks"></div></div><div class="panel quote"><small>✦ A CAREER NOTE</small><h3>Don't wait until you feel 100% ready.</h3><p>Start with what you know, show what you've built and keep learning as you go.</p></div></div></section>
+<section class="page" id="builder"><div class="heading"><div><small>01 / CREATE</small><h1>Build your resume<em>.</em></h1><p class="muted">Tell your story clearly. We'll help you shape it into a professional profile.</p></div><button class="outline" id="reset">Reset form</button></div><div class="builder"><div class="panel"><h3>01　Personal details</h3><div class="grid"><div class="field"><label>Full name</label><input id="rName" placeholder="Your full name"></div><div class="field"><label>Email</label><input id="rEmail" placeholder="name@email.com"></div><div class="field"><label>Phone</label><input id="rPhone" placeholder="+91 98765 43210"></div><div class="field"><label>Location</label><input id="rLocation" placeholder="City, State"></div></div><hr><h3>02　Professional summary</h3><div class="field"><textarea id="rSummary" placeholder="Write 2–3 lines about your strengths and career goal..."></textarea></div><hr><h3>03　Education</h3><div class="field"><textarea id="rEducation" placeholder="Qualification — Institute, year"></textarea></div><hr><h3>04　Skills & projects</h3><div class="field"><label>Skills (comma separated)</label><input id="rSkills" placeholder="Python, HTML, CSS, SQL"></div><div class="field"><label>Projects / experience</label><textarea id="rProjects" placeholder="Project name — what you built, tools used and result..."></textarea></div><div class="template"><b>Choose a style</b><button class="tpl active" data-template="classic">Classic</button><button class="tpl" data-template="modern">Modern</button><button class="tpl" data-template="minimal">Minimal</button></div><button class="primary wide" id="saveResume">Save resume details ✓</button></div><div><div class="previewtop"><div><small>LIVE PREVIEW</small><h3>Your resume</h3></div><button class="dark" id="download">Download PDF ↗</button></div><div class="paper" id="paper"><div class="paperhead"><h2 id="pName">Your Name</h2><p id="pContact">email@example.com · +91 00000 00000 · Your City</p></div><h4>PROFILE</h4><p id="pSummary">Your professional summary will appear here.</p><h4>EDUCATION</h4><p id="pEducation">Your education details will appear here.</p><h4>SKILLS</h4><p id="pSkills">Your skills will appear here.</p><h4>PROJECTS & EXPERIENCE</h4><p id="pProjects">Your projects will appear here.</p></div><p class="muted note">Complete each section to create a stronger first impression.</p></div></div></section>
+<section class="page" id="analyzer"><div class="heading"><div><small>02 / IMPROVE</small><h1>Give your resume a check-up<em>.</em></h1><p class="muted">Upload a PDF to get a sample profile review and improvement checklist.</p></div></div><div class="two"><div class="panel center"><div class="uploadicon">↑</div><h2>Drop your resume here</h2><p class="muted">PDF file, up to 5 MB</p><label class="drop" for="file"><b>⇧　Choose a PDF file</b><small>or drag and drop it here</small><input type="file" id="file" accept="application/pdf"></label><p id="filename" class="muted">No file selected yet</p><button class="primary wide" id="analyze" disabled>Analyze my resume →</button><p class="tiny">Demo review only. Real AI/PDF text analysis requires backend integration.</p></div><div class="panel lavender"><small>WHAT YOU'LL REVIEW</small><h2>A stronger resume starts with the basics.</h2><div class="review"><b>01　Profile clarity</b><p>Is your introduction focused and easy to understand?</p></div><div class="review"><b>02　Skills & keywords</b><p>Are relevant skills visible to a recruiter?</p></div><div class="review"><b>03　Projects & impact</b><p>Do your projects explain what you actually did?</p></div><div class="review"><b>04　Completeness</b><p>Are contact, education and key sections included?</p></div></div></div><div class="panel report" id="report" hidden><div class="reporthead"><div><small>YOUR REVIEW</small><h2>Resume review summary</h2><p id="reportname" class="muted"></p></div><div class="score">78<small>/100</small></div></div><div class="cards reportcards"><div><b class="good">✓ Looks good</b><h3>Contact details</h3><p>Make sure your email and phone number are current.</p></div><div><b class="improve">↗ Can improve</b><h3>Project impact</h3><p>Add measurable results and explain your contribution.</p></div><div><b class="improve">↗ Can improve</b><h3>Relevant keywords</h3><p>Use skills that match the roles you are applying for.</p></div></div><p class="tiny">Illustrative demo score, not an actual AI-generated assessment.</p></div></section>
+<section class="page" id="career"><div class="heading"><div><small>03 / DISCOVER</small><h1>Find a direction that fits<em>.</em></h1><p class="muted">Add your skills and interests to explore possible career paths.</p></div></div><div class="two"><div class="panel"><small>LET'S GET TO KNOW YOUR SKILLS</small><h2>What do you enjoy working with?</h2><p class="muted">Choose skills you know or want to explore.</p><div id="skills" class="chips"><button>Python</button><button>Java</button><button>HTML</button><button>CSS</button><button>JavaScript</button><button>SQL</button><button>Linux</button><button>Cloud</button><button>AI/ML</button><button>Communication</button><button>Data Analysis</button><button>Cybersecurity</button></div><div class="field"><label>Other interests (optional)</label><input id="interest" placeholder="e.g. building apps, solving problems"></div><button class="primary wide" id="find">Find matching careers →</button></div><div id="results" class="resultempty"><div class="orbit">✳</div><h3>Your next possibility is waiting.</h3><p>Select a few skills and we'll suggest career paths to explore.</p></div></div></section>
+<section class="page" id="roadmap"><div class="heading"><div><small>04 / GROW</small><h1>Your learning roadmap<em>.</em></h1><p class="muted">A practical starter path for building job-ready skills.</p></div><div class="field selectfield"><label>Choose a path</label><select id="role"><option value="frontend">Frontend Developer</option><option value="python">Python Developer</option><option value="devops">DevOps / Cloud Engineer</option><option value="data">Data Analyst</option><option value="cyber">Cybersecurity Analyst</option></select></div></div><div class="roadbanner"><small>YOUR NEXT 6 STEPS</small><h2 id="roadtitle">Frontend Developer pathway</h2><p>Learn the foundations, build proof of your skills and prepare to apply.</p></div><div class="roadlayout"><div id="timeline" class="timeline"></div><div class="panel resources"><small>KEEP LEARNING</small><h3>Useful learning spaces</h3><a href="https://developer.mozilla.org/" target="_blank">MDN Web Docs ↗</a><a href="https://www.freecodecamp.org/" target="_blank">freeCodeCamp ↗</a><a href="https://www.w3schools.com/" target="_blank">W3Schools ↗</a><a href="https://roadmap.sh/" target="_blank">Developer Roadmaps ↗</a></div></div></section>
+<section class="page" id="profile"><div class="heading"><div><small>YOUR ACCOUNT</small><h1>My profile<em>.</em></h1><p class="muted">Manage your personal details and career preferences.</p></div></div><div class="profile-layout"><div class="panel profile-card"><div class="profile-avatar" id="profileAvatar">U</div><h2 id="profileDisplayName">Your name</h2><p class="muted" id="profileDisplayEmail">you@example.com</p><span class="profile-badge">✦ CareerPilot member</span></div><div class="panel"><h3>Personal information</h3><div class="grid"><div class="field"><label>Full name</label><input id="profileName" placeholder="Your full name"></div><div class="field"><label>Email address</label><input id="profileEmail" type="email" readonly></div><div class="field"><label>Phone number</label><input id="profilePhone" placeholder="+91 98765 43210"></div><div class="field"><label>Location</label><input id="profileLocation" placeholder="City, State"></div><div class="field"><label>Education</label><input id="profileEducation" placeholder="e.g. B.E. Computer Engineering"></div><div class="field"><label>Target career</label><select id="profileCareer"><option value="">Choose a career</option><option>Frontend Developer</option><option>Python Developer</option><option>DevOps / Cloud Engineer</option><option>Data Analyst</option><option>Cybersecurity Analyst</option><option>AI / ML Engineer</option></select></div></div><button class="primary" id="saveProfile">Save profile ✓</button></div></div><div class="panel profile-security"><small>ACCOUNT SECURITY</small><h3>Your account is protected by your sign-in credentials.</h3><p class="muted">For this demo, account and profile information is stored in this browser. Use Sign out when you're finished.</p><button class="outline" id="profileLogout">Sign out ↗</button></div></section>
+</div><footer>✦ CAREERPILOT <span>Build with purpose. Grow with confidence.</span></footer></main></div><div id="toast"></div><script src="script.js"></script></body></html>
